@@ -1,0 +1,15 @@
+{
+  "gradual_typing": true,
+  "typing_interval_ms": 280,
+  "word_pause_ms": 950,
+  "line_pause_ms": 2400,
+  "punctuation_pause_ms": 600,
+  "human_jitter": true,
+  "intellisense_enabled": true,
+  "correction_simulation": true,
+  "correction_error_probability": 0.05,
+  "review_interval_lines": 15,
+  "review_enabled": true,
+  "target_app_name": "auto",
+  "require_window_focus": true
+}
